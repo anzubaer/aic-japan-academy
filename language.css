@@ -1,0 +1,47 @@
+/* Updated Grid for 4 Columns */
+.info-grid.four-cols {
+    display: flex;
+    gap: 15px;
+}
+
+.four-cols .card {
+    flex: 1;
+    font-size: 0.9rem;
+}
+
+/* Platform List Rows */
+.platform-list {
+    margin-top: 20px;
+}
+
+.platform-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.platform-row span {
+    font-weight: bold;
+    color: #444;
+}
+
+.btn-small {
+    background: #888;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-size: 11px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+/* Active Nav State */
+.main-nav li.active {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    position: relative;
+    top: 1px;
+}
